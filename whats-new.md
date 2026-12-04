@@ -6,6 +6,10 @@ description: What we've shipped recently, newest first.
 
 We ship every week. This page collects the bigger releases, with a link to each announcement. Follow [@CieloFinance](https://x.com/CieloFinance) or [Cielo Announcements](https://t.me/cieloannouncements) to see them as they land.
 
+## December 2026
+
+* **Copy Traders tab** on wallet profiles: see who's copying a wallet and compare their copy speed, fees per buy, % of sells copied, PnL, ROI and win rate side by side. All paid plans. See [Wallet Profiles](wallet-tracking/my-wallets/wallet-profiles.md#copy-traders). [Post](https://x.com/CieloFinance/status/2128864546265976947)
+
 ## November 2026
 
 * **TWAPs**: split a large buy or sell into smaller trades over time, with randomized timing and size, to cut price impact and slippage. See [Trading overview](trading/overview.md#twap). [Post](https://x.com/CieloFinance/status/2123059650283090401)

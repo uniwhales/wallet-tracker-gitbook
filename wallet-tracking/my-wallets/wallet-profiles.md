@@ -27,9 +27,33 @@ In the wallet header, the wallet profile displays the following tabs:
 * **Portfolio:** Shows current tokens held by this wallet and aggregate balance.
 * **Stats**: Available to Pro + Whale users. Provides a detailed breakdown of trading activity and behavior for this wallet.
 * **Hyperliquid**: This tab is displayed for EVM wallets and is available to Pro + Whale users. Displays Hyperliquid activity including PnL and current positions.
+* **Copy Traders**: Available on all paid plans, for Solana wallets. Shows the wallets that copy this one and how their copies did. See [Copy Traders](wallet-profiles.md#copy-traders) below.
 * **Related Wallets**: Shows wallets that have most frequently interacted with this user. These wallets may be controlled by the same user or they may be exchange addresses. Whale users can switch between a **Table** of counterparties (net flow, received, sent, volume, balance and tokens) and a **Map** that shows how the wallets connect, for 1d, 7d, 30d or All. Click a counterparty to see every transfer between the two wallets, or **All Transfers** to see everything the wallet moved.
 
 {% embed url="https://x.com/CieloFinance/status/2120563980955439546" %}
+
+### Copy Traders
+
+The **Copy Traders** tab shows who is copying a wallet and whether it's working for them. **Copied by** lists the wallets that buy right after this wallet, with each copier's results on the tokens it copied from it, for the last 1d, 7d or 30d.
+
+| Column            | What it shows                                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Tokens copied** | Tokens where the copier's first buy matched this wallet's, and the share of the copier's first buys that is.                                                         |
+| **Delay**         | Typical gap between this wallet's buy and the copy. A Solana slot is about 0.4 seconds. Three bars: same slot. Two bars: about one slot. One bar: two slots or more. |
+| **Fees / buy**    | Typical (median) fees the copier paid on one copy buy: base fee, priority fee and tip together. Pay more than this to land ahead of it.                              |
+| **Sells copied**  | Share of the copied tokens where the copier also sold after this wallet sold.                                                                                        |
+| **Bought / Sold** | Spent and received on the copied tokens. The second line is the average size.                                                                                        |
+| **PnL / ROI**     | Realized plus unrealized profit on the copied tokens, and that profit as a share of the amount bought.                                                               |
+| **Win rate**      | Share of closed copied positions that ended in profit.                                                                                                               |
+| **Last copy**     | Most recent matched buy.                                                                                                                                             |
+
+Sort or filter by any column. Use it to see whether a wallet is still worth copying, how fast you need to be to beat its other copiers, and what fees to set on your [trading agent](../../trading-agents/copy-trading.md).
+
+{% hint style="info" %}
+Cielo users who copy this wallet aren't shown. Who you copy on Cielo stays private.
+{% endhint %}
+
+{% embed url="https://x.com/CieloFinance/status/2128864546265976947" %}
 
 ### Tags
 
