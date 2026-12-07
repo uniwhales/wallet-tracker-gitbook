@@ -8,11 +8,7 @@ We ship every week. This page collects the bigger releases, with a link to each 
 
 ## December 2026
 
-* **Copy Traders tab** on wallet profiles: see who's copying a wallet and compare their copy speed, fees per buy, % of sells copied, PnL, ROI and win rate side by side. All paid plans. See [Wallet Profiles](wallet-tracking/my-wallets/wallet-profiles.md#copy-traders). [Post](https://x.com/CieloFinance/status/2128864546265976947)
-
-## November 2026
-
-* **Supersonic**: our fastest execution mode for Solana copy trading. It learns what other copy traders pay, then outbids them or lowers your fee, and sends each buy to the top providers at once. See [Agent settings](trading-agents/agent-settings.md#supersonic). [Post](https://x.com/CieloFinance/status/2128968603466924099), [What is Supersonic?](https://x.com/CieloFinance/status/2129281312142053671)
+* **Supersonic**: our fastest execution mode for Solana copy trading. It learns what other copy traders pay, then outbids them or lowers your fee, and sends each buy to the top providers at once. See [Agent settings](trading-agents/agent-settings.md#supersonic). [Post](https://x.com/CieloFinance/status/2128968603466924099), [What is Supersonic?](https://x.com/CieloFinance/status/2129281312142053671), [Setup tutorial](https://x.com/CieloFinance/status/2129976209429676128)
 * **Copy Traders tab** on wallet profiles: see who's copying a wallet and compare their copy speed, fees per buy, % of sells copied, PnL, ROI and win rate side by side. All paid plans. See [Wallet Profiles](wallet-tracking/my-wallets/wallet-profiles.md#copy-traders). [Post](https://x.com/CieloFinance/status/2128864546265976947)
 
 ## November 2026

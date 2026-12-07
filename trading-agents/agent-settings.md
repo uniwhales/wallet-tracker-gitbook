@@ -69,6 +69,10 @@ It applies to copy buys only. Cielo sets the fees on sells for you.
 
 **Set up a Supersonic agent**
 
+Watch the step-by-step video, or follow the steps below.
+
+{% embed url="https://x.com/CieloFinance/status/2129976209429676128" %}
+
 1. Go to **Agents > New agent**.
 2. Under **Trades from**, pick **Solana** and the wallet the agent trades from.
 3. Pick a preset, or keep **Starter agent**.
