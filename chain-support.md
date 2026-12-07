@@ -1,3 +1,7 @@
+---
+description: What Cielo tracks and trades on each chain.
+---
+
 # Chain Support
 
 #### Tracking and alerts
@@ -17,3 +21,5 @@
 | -------------- | :------: | :--: | :----: | :-: | :-------: | :-----: | :------: | :-: | :----------: |
 | Manual trading |     ✓    |   ✓  |    ✓   |  ✓  |     ✓     |    ✓    |     —    |  —  |       —      |
 | Trading agents |     —    |   ✓  |    ✓   |  ✓  |     ✓     |    ✓    |     —    |  —  |       —      |
+
+More chains coming soon.

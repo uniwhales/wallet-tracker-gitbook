@@ -10,7 +10,7 @@ coverY: 0
 
 _Cielo is a universal information and execution layer for web3._ It lets you discover, track, trade, and copy trade tokens within a single interface.
 
-Whether you're tracking whales or copying their trades automatically, Cielo makes onchain make sense.
+Whether you're tracking whales or copying their trades automatically, Cielo makes onchain make sense. 750k+ users track and trade on Cielo, and over $250M in copy trading volume has gone through its copy engine.
 
 **🚀 What Cielo does**
 

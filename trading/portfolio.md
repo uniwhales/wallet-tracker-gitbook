@@ -1,3 +1,7 @@
+---
+description: Your trading wallets, balances and PnL across every chain you trade on Cielo.
+---
+
 # Portfolio
 
 [**Portfolio**](https://app.cielo.finance/portfolio/spot) displays the balance and dollar value of the assets you hold in your Cielo trading wallets on Solana, Ethereum, Base, Robinhood, Elysium and Arc. It also reveals PnL, allowing you to view trading performance over time.

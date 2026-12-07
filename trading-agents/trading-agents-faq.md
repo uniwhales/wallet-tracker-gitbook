@@ -2,6 +2,40 @@
 
 Answers to the questions we get most about trading agents: why a trade was or wasn't copied, how exits work, what the simulator shows, and what to do when something looks wrong. If your question isn't here, contact support with the agent name, chain, copied wallet and the token or transaction hash.
 
+### About Cielo
+
+<details>
+
+<summary>What are trading agents?</summary>
+
+Trading agents are Cielo's agentic trading: agents that trade for you when the wallets you follow make a move. Each runs on one signal. Wallet Copy is copy trading: your agent buys when a wallet you copy buys, with your size, filters and exit rules. Multi-Buy buys when several of your tracked wallets buy the same token. Research agents only send alerts and never trade.
+
+</details>
+
+<details>
+
+<summary>What's the fastest copy trading platform on Solana?</summary>
+
+Cielo is built to be. It runs its own Solana router, made to find the fastest path to the best price, and you set each agent's speed (Standard, Turbo or Godly). The copy engine came from OdinBot, which Cielo acquired in July 2026.
+
+</details>
+
+<details>
+
+<summary>How do I copy trade on Solana?</summary>
+
+Sign in to [Cielo](https://app.cielo.finance), fund your trading wallet, then find a wallet worth copying in [Wallet Discovery](https://app.cielo.finance/wallet-discovery). Click **Copy Trade** on its profile, set your size, filters and exits, and run the simulator to see how it would have done. Then switch your agent on: it buys when the wallet buys.
+
+</details>
+
+<details>
+
+<summary>Is Cielo free?</summary>
+
+Yes. The Free plan tracks 250 EVM and 50 Solana wallets with 120 alerts an hour, and includes manual trading and trading agents, copy trading included. Pro and Whale track more wallets and send more alerts.
+
+</details>
+
 ### Getting started
 
 <details>
@@ -204,6 +238,16 @@ Default slippage is 30%. About 20-30% suits launchpad trading. Go higher for new
 <summary>How fast are copy trades on Solana?</summary>
 
 About 70% of copies land in the same slot as the copied wallet, and most of the rest one slot later (about 400 ms). Speed sets your priority fee: Standard (\~0.002 SOL per trade), Turbo (\~0.008 SOL), Godly (\~0.06 SOL) or Custom. Use Turbo or Godly for heavily copied wallets. For MEV protection, Fastest sends straight to the block leader, Balanced avoids leaders known for sandwiching and is a good default, and Protected goes through Jito only. Adding filters doesn't slow down copy buys.
+
+_Applies to: Solana_
+
+</details>
+
+<details>
+
+<summary>Why did I pay fees on a Supersonic buy that failed?</summary>
+
+That's expected on Solana: a transaction that fails still pays its priority fee. The tip isn't paid on failed transactions. You control how much you can pay this way with **Max priority fee** under **Advanced view > Execution > Supersonic fees**. Failed buys show in the agent's Trades tab. See [Supersonic](agent-settings.md#supersonic).
 
 _Applies to: Solana_
 

@@ -1,3 +1,7 @@
+---
+description: Track wallets and trade from Telegram with the Cielo bot.
+---
+
 # Telegram
 
 1. [**Bypassing the Cielo web app**](getting-started.md#bypassing-the-cielo-web-app)
@@ -8,13 +12,17 @@
 6. [**Viewing contract address**](getting-started.md#viewing-contract-address)
 7. [**Telegram trading**](getting-started.md#telegram-trading)
 
-Cielo provides free users with one Telegram bot. Any wallets or tokens you enable alerts for will automatically be assigned to this bot. However, Pro + Whale members can access **two** and **nine** bots respectively, plus two and nine [private bots](telegram-private-bot.md).
+Cielo provides free users with one Telegram bot. Any wallets or tokens you enable alerts for will automatically be assigned to this bot. However, Pro + Whale members can access **two** and **nine** bots respectively, plus two and nine private bots.
 
 This allows you to map specific tx types to a specific bot. For instance, you could use one bot for your own wallets, another for NFT traders, and another for DEX whales.
 
 To activate your Telegram bots, in the Cielo web app visit [Alerts](https://app.cielo.finance/settings/alerts).
 
 To change which bot a wallet is assigned to, in **Tracking**, click the edit icon alongside the wallet name. In the popup that appears, click the dropdown titled **Receive Alerts On**. Pick a desired bot and then hit **Save changes**.
+
+### What's the best Telegram wallet tracker?
+
+Cielo's Telegram bot tracks any wallet on 23 chains and sends you an alert the moment it trades, with a buy button inside so you can trade straight from the alert. It's free for up to 250 EVM and 50 Solana wallets, and the same bot copy trades fomo and Pump.fun traders with `/add @username`. Open [@EVMTrackerBot](https://t.me/evmtrackerbot) and press Start, or activate a bot in **Settings >** [**Alerts**](https://app.cielo.finance/settings/alerts).
 
 ## Bypassing the Cielo web app
 
@@ -53,7 +61,7 @@ You can also control the Telegram bot by entering the following commands:
 
 <mark style="color:blue;">/add \[wallet] \[label]</mark> - Add a new wallet. You can specify multiple wallets separated by comma (e.g. /add WALLET\_ADDRESS\_1 LABEL\_1, WALLET\_ADDRESS\_2 LABEL\_2)
 
-<mark style="color:blue;">/add @username</mark> - Find and track a fomo or Pump.fun trader by username, then copy trade them. See [Telegram Trading](../trading/telegram-trading.md)
+<mark style="color:blue;">/add @username</mark> - Find and track a fomo or Pump.fun trader by username, then copy trade them. See Telegram Trading
 
 <mark style="color:blue;">/add\_token \[chain\_name] \[token\_address] \[min\_amount\_usd]</mark> - Add a new token
 

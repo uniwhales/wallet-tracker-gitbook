@@ -12,6 +12,11 @@ We ship every week. This page collects the bigger releases, with a link to each 
 
 ## November 2026
 
+* **Supersonic**: our fastest execution mode for Solana copy trading. It learns what other copy traders pay, then outbids them or lowers your fee, and sends each buy to the top providers at once. See [Agent settings](trading-agents/agent-settings.md#supersonic). [Post](https://x.com/CieloFinance/status/2128968603466924099), [What is Supersonic?](https://x.com/CieloFinance/status/2129281312142053671)
+* **Copy Traders tab** on wallet profiles: see who's copying a wallet and compare their copy speed, fees per buy, % of sells copied, PnL, ROI and win rate side by side. All paid plans. See [Wallet Profiles](wallet-tracking/my-wallets/wallet-profiles.md#copy-traders). [Post](https://x.com/CieloFinance/status/2128864546265976947)
+
+## November 2026
+
 * **TWAPs**: split a large buy or sell into smaller trades over time, with randomized timing and size, to cut price impact and slippage. See [Trading overview](trading/overview.md#twap). [Post](https://x.com/CieloFinance/status/2123059650283090401)
 * **AI Copilot (beta)**: ask about any token, wallet or your own trading, and get answers from Cielo's data. See [AI Copilot](trading/ai-copilot.md). [Post](https://x.com/CieloFinance/status/2122735756489679280)
 * **Related Wallets counterparty table**: see what each counterparty sent and received, tx counts and net flow, then click through to every transfer between two wallets. Whale only. See [Wallet Profiles](wallet-tracking/my-wallets/wallet-profiles.md). [Post](https://x.com/CieloFinance/status/2120563980955439546)
