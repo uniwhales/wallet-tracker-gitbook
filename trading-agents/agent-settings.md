@@ -46,53 +46,20 @@ On EVM, set your platforms deliberately. They keep the agent on the launchpads y
 
 ### Execution
 
-| Setting                              | What it does                                                                                                                                                                                                                                                                                                 |
-| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Supersonic** _(Solana, copy buys)_ | Cielo's fastest execution mode for copy trading on Solana. It sets the fee for each copy buy from what other copy traders pay. See [Supersonic](agent-settings.md#supersonic) below.                                                                                                                         |
-| **Speed** _(Solana)_                 | The priority fee each trade pays. **Standard** (about 0.002 SOL) is fast in normal conditions. **Turbo** (about 0.008 SOL) stays fast when the network is busy. **Godly** (about 0.06 SOL) is for winning races on heavily copied wallets. **Custom** lets you set the fee and tip yourself. Default: Turbo. |
-| **Gas** _(EVM)_                      | **Auto** sets gas for you. You can also set your own gas and priority tip, separately for buys and sells. On Robinhood, higher gas doesn't make trades land faster, so leave it on **Auto**.                                                                                                                 |
-| **MEV protection**                   | Protects your trades from sandwich bots. On Solana, **Fastest** sends straight to the block leader, **Balanced** only sends to leaders with no history of sandwiching, and **Protected** goes only through Jito (default: Balanced). On EVM, **Secure** is on by default.                                    |
-| **Slippage**                         | The most the price can move before the trade is rejected. Default 30%. Raise it for new bonding-curve tokens and heavily copied wallets; keep it tighter elsewhere.                                                                                                                                          |
-| **Degen mode** _(Solana)_            | Turns off the engine's price safety checks, so trades go through even at entries it would normally refuse. Leave it off unless you know exactly why you need it.                                                                                                                                             |
+| Setting                              | What it does                                                                                                                                                                                                                                                                                                                            |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Supersonic** _(Solana, copy buys)_ | Cielo's fastest execution mode for copy trading on Solana. It sets the fee for each copy buy from what other copy traders pay. See [Supersonic](supersonic.md).                                                                                                                                                                         |
+| **Speed** _(Solana)_                 | The priority fee each trade pays. **Standard** (about 0.002 SOL) is fast in normal conditions. **Turbo** (about 0.008 SOL) stays fast when the network is busy. **Godly** (about 0.06 SOL) is for winning races on heavily copied wallets. **Custom** lets you set the fee and tip yourself. New Solana agents start on **Supersonic**. |
+| **Gas** _(EVM)_                      | **Auto** sets gas for you. You can also set your own gas and priority tip, separately for buys and sells. On Robinhood, higher gas doesn't make trades land faster, so leave it on **Auto**.                                                                                                                                            |
+| **MEV protection**                   | Protects your trades from sandwich bots. On Solana, **Fastest** sends straight to the block leader, **Balanced** only sends to leaders with no history of sandwiching, and **Protected** goes only through Jito (default: Balanced). On EVM, **Secure** is on by default.                                                               |
+| **Slippage**                         | The most the price can move before the trade is rejected. Default 30%. Raise it for new bonding-curve tokens and heavily copied wallets; keep it tighter elsewhere.                                                                                                                                                                     |
+| **Degen mode** _(Solana)_            | Turns off the engine's price safety checks, so trades go through even at entries it would normally refuse. Leave it off unless you know exactly why you need it.                                                                                                                                                                        |
 
 ### Supersonic
 
-Supersonic is the execution mode we built for the fastest copy trading on Solana.
+Supersonic is the default execution mode for new Solana agents. It learns what other copy traders pay, then outbids them or lowers your fee, and sends each buy to the best providers at once from servers covering 95%+ of Solana stake. It applies to copy buys only; Cielo sets the fees on sells.
 
-* Your buys go out from tuned global servers that cover 95%+ of Solana stake.
-* It learns what other copy traders pay, then either outbids them or lowers your fee when it can.
-* Each buy is sent to the top providers at once, with different tip and priority fee combinations.
-
-It applies to copy buys only. Cielo sets the fees on sells for you.
-
-{% embed url="https://x.com/CieloFinance/status/2129281312142053671" %}
-
-**Set up a Supersonic agent**
-
-Watch the step-by-step video, or follow the steps below.
-
-{% embed url="https://x.com/CieloFinance/status/2129976209429676128" %}
-
-1. Go to **Agents > New agent**.
-2. Under **Trades from**, pick **Solana** and the wallet the agent trades from.
-3. Pick a preset, or keep **Starter agent**.
-4. Add the wallets to copy. The Simulation panel shows how the last 7 days would have gone.
-5. Under **Settings for this agent > Execution**, pick **Supersonic** as the speed.
-6. Click **Create and start with Supersonic**.
-
-The first time a wallet uses Supersonic, you'll see a one-time setup: **Enable Supersonic**, paid from that wallet (0.0106 SOL on Dec 7 2026). It turns Supersonic on for that agent right away. Other agents on the same wallet just get a toggle, with no second setup.
-
-**Supersonic fees** (under **Advanced view > Execution**, buys only; leave a field empty to use the default):
-
-| Setting                      | What it does                                                                                                                                  |
-| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Max priority fee (SOL)**   | The most a copy buy will pay in priority fee.                                                                                                 |
-| **Outbid top copier by (%)** | How far above the top copier's fee to bid. Default 10%.                                                                                       |
-| **Speed fee between**        | The range Supersonic stays inside when it picks the priority fee and tip combination, in SOL and as a % of the buy. Default 0.001 SOL to 20%. |
-
-{% hint style="info" %}
-**Failed transactions can still cost fees.** On Solana, a buy that fails still pays its priority fee, so a Supersonic buy can fail and still cost you something. The tip isn't paid on failed transactions. To limit what you pay on failed buys, set a **Max priority fee**.
-{% endhint %}
+Setup, the one-time wallet setup, the **Supersonic fees** settings and fees on failed transactions are all on the [Supersonic](supersonic.md) page.
 
 ## Sell
 

@@ -11,6 +11,7 @@
 * [Overview](trading-agents/overview.md)
 * [Copy trading](trading-agents/copy-trading.md)
 * [Agent settings](trading-agents/agent-settings.md)
+* [Supersonic](trading-agents/supersonic.md)
 * [Simulator and Ask AI](trading-agents/simulator.md)
 * [Trading agents FAQ](trading-agents/trading-agents-faq.md)
 
