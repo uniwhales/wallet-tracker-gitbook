@@ -18,6 +18,7 @@ Every agent runs on one signal, which decides when it buys.
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Wallet Copy**                    | A wallet you copy buys a token. This is copy trading. See [Copy trading](copy-trading.md).                                                 |
 | **Multi-Buy**                      | Several of your tracked wallets buy the same token inside a short window. You're trading on confluence instead of one wallet's conviction. |
+| **Callout sniping**                | A caller you follow calls a Solana token. The agent buys it once, at Supersonic speed. See [Callout sniping](callout-sniping.md).          |
 | **Trending Token** _(coming soon)_ | A token climbs the trending rankings.                                                                                                      |
 
 Whichever signal you pick, most of the same settings apply: token filters, buy size, execution, and exit rules. They're all listed in [Agent settings](agent-settings.md).

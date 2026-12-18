@@ -8,6 +8,8 @@ This is the full list of trading agent settings, in the order they appear under 
 
 Settings marked _Solana_ or _EVM_ only exist on that type of agent. EVM covers Base, Robinhood, Elysium and Arc.
 
+Callout sniping agents have a **Callers** section instead of copied wallets. See [Callout sniping](callout-sniping.md).
+
 ## Token filters
 
 Filters decide which buys the agent copies. A buy that fails a filter is skipped, and the reason shows in the agent's **Trades** tab.

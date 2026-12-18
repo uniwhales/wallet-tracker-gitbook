@@ -55,7 +55,7 @@ Copy trading runs through trading agents on the Agents page. The quickest way is
 
 <summary>What types of trading agents are there?</summary>
 
-There are two signal types. Wallet Copy buys whenever any wallet you copy buys. Multi-Buy buys only when several of your tracked wallets buy the same token within a time window, and it can use your lists, including public lists you follow. A Trending Token signal is coming soon.
+There are three signal types. Wallet Copy buys whenever any wallet you copy buys. Multi-Buy buys only when several of your tracked wallets buy the same token within a time window, and it can use your lists, including public lists you follow. [Callout sniping](callout-sniping.md) buys a Solana token once when a caller you follow calls it. A Trending Token signal is coming soon.
 
 </details>
 

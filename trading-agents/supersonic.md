@@ -14,6 +14,8 @@ Supersonic is the execution mode we built for the fastest copy trading on Solana
 
 Supersonic applies to copy buys on Solana trading agents. Cielo sets the fees on sells for you.
 
+[Callout sniping](callout-sniping.md) agents run on Supersonic too, with their own **Fee per buy** and **Max priority fee**.
+
 {% embed url="https://x.com/CieloFinance/status/2129281312142053671" %}
 
 ## Set up a Supersonic agent
